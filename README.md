@@ -140,7 +140,7 @@
 <p align="center">I'm combining my systems and development background with my cybersecurity specialization course. Right now I'm interested in:</p>
 
 <table align="center">
-<tr><td>🔐 <b>Secrets & key signing</b></td><td>Secrets management and hardware-backed signing, studying Go projects such as the Doppler CLI and Arc Remote Signer (AWS Nitro Enclaves)</td></tr>
+<tr><td>🔐 <b>Secrets & key signing</b></td><td>Secrets management and hardware-backed signing, studying Go projects</td></tr>
 <tr><td>🤖 <b>AI in real workflows</b></td><td>AI-assisted development (certified by BigSchool), and automating and extending developer tools with LLMs</td></tr>
 <tr><td>📡 <b>Monitoring & response</b></td><td>Zabbix, Elastic Stack, logs and incident management as a base for detection and response</td></tr>
 </table>
