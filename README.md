@@ -6,7 +6,7 @@
 
 **Web Developer · Systems · Cybersecurity & AI enthusiast**
 
-📍 Estepona, Spain
+📍 Málaga, Spain
 
 <a href="https://joseantonioacebedoaragon.github.io/Curriculum/"><img src="https://img.shields.io/badge/CV-Live-3DDC84?style=for-the-badge&logo=googlechrome&logoColor=3DDC84&labelColor=0D1117" alt="CV" /></a>
 <a href="https://es.linkedin.com/in/jos%C3%A9-antonio-acebedo-arag%C3%B3n-5a164523a"><img src="https://img.shields.io/badge/LinkedIn-Connect-FFC933?style=for-the-badge&logo=linkedin&logoColor=FFC933&labelColor=0D1117" alt="LinkedIn" /></a>
