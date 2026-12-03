@@ -26,7 +26,7 @@
 <tr><td>🏨 <b>Currently</b></td><td>IT Helpdesk at Ikos Iberia Resorts</td></tr>
 <tr><td>🔭 <b>Working on</b></td><td>Back-end services with Spring Boot, PHP / Slim and RabbitMQ</td></tr>
 <tr><td>🛠️ <b>Day to day</b></td><td>Linux servers, Docker containers and monitoring with Zabbix</td></tr>
-<tr><td>🛡️ <b>Studying</b></td><td>Master's degree in Cybersecurity</td></tr>
+<tr><td>🛡️ <b>Studying</b></td><td>Specialization Course in Cybersecurity in IT Environments (CIFP Nº1 de Ceuta, online)</td></tr>
 <tr><td>🤖 <b>Exploring</b></td><td>AI-assisted development and custom tooling (mods) for Claude Code</td></tr>
 <tr><td>💬 <b>Ask me about</b></td><td>Java, PHP, TypeScript, Linux, Docker, Zabbix, RabbitMQ, MySQL</td></tr>
 <tr><td>🤝 <b>Open to</b></td><td>Collaborating on innovative web applications</td></tr>
@@ -46,7 +46,7 @@
 
 <table align="center">
 <tr><th></th><th>Studies</th><th>Institution</th><th>Period</th></tr>
-<tr><td>🛡️</td><td><b>Master's degree in Cybersecurity</b></td><td>—</td><td>In progress</td></tr>
+<tr><td>🛡️</td><td><b>Specialization Course in Cybersecurity in IT Environments</b></td><td>CIFP Nº1 de Ceuta (online)</td><td>2026 – Present</td></tr>
 <tr><td>💻</td><td><b>Web Application Development (DAW)</b></td><td>IES Mar de Alborán</td><td>2023 – 2025</td></tr>
 <tr><td>🖧</td><td><b>Microcomputer Systems and Networks (SMR)</b></td><td>IES Mar de Alborán</td><td>2021 – 2023</td></tr>
 </table>
@@ -85,25 +85,34 @@
 <img src="https://img.shields.io/badge/SCSS-161B22?style=for-the-badge&logo=sass&logoColor=FFC933" alt="SCSS" />
 <img src="https://img.shields.io/badge/Less-161B22?style=for-the-badge&logo=less&logoColor=FFC933" alt="Less" />
 <img src="https://img.shields.io/badge/Twig-161B22?style=for-the-badge&logo=twig&logoColor=FFC933" alt="Twig" />
+<img src="https://img.shields.io/badge/Thymeleaf-161B22?style=for-the-badge&logo=thymeleaf&logoColor=FFC933" alt="Thymeleaf" />
 <img src="https://img.shields.io/badge/Bootstrap-161B22?style=for-the-badge&logo=bootstrap&logoColor=FFC933" alt="Bootstrap" />
 
-**Frameworks & messaging**
+**Frameworks, data & messaging**
 
 <img src="https://img.shields.io/badge/Spring Boot-161B22?style=for-the-badge&logo=spring&logoColor=FF8A1F" alt="Spring Boot" />
 <img src="https://img.shields.io/badge/Slim-161B22?style=for-the-badge&logo=slim&logoColor=FF8A1F" alt="Slim" />
 <img src="https://img.shields.io/badge/RabbitMQ-161B22?style=for-the-badge&logo=rabbitmq&logoColor=FF8A1F" alt="RabbitMQ" />
 <img src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=FF8A1F" alt="MySQL" />
+<img src="https://img.shields.io/badge/Postman-161B22?style=for-the-badge&logo=postman&logoColor=FF8A1F" alt="Postman" />
 
-**Infrastructure, security & tools**
+**Infrastructure, monitoring & DevOps**
 
 <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=A7F3D0" alt="Linux" />
 <img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=A7F3D0" alt="Docker" />
+<img src="https://img.shields.io/badge/Rancher-161B22?style=for-the-badge&logo=rancher&logoColor=A7F3D0" alt="Rancher" />
+<img src="https://img.shields.io/badge/Argo-161B22?style=for-the-badge&logo=argo&logoColor=A7F3D0" alt="Argo" />
+<img src="https://img.shields.io/badge/Elastic Stack-161B22?style=for-the-badge&logo=elasticstack&logoColor=A7F3D0" alt="Elastic Stack" />
 <img src="https://img.shields.io/badge/Zabbix-161B22?style=for-the-badge&logo=zabbix&logoColor=A7F3D0" alt="Zabbix" />
-<img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=A7F3D0" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=A7F3D0" alt="GitHub" />
-<img src="https://img.shields.io/badge/IntelliJ IDEA-161B22?style=for-the-badge&logo=intellijidea&logoColor=A7F3D0" alt="IntelliJ IDEA" />
-<img src="https://img.shields.io/badge/VS Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=A7F3D0" alt="VS Code" />
-<img src="https://img.shields.io/badge/Claude Code-161B22?style=for-the-badge&logo=anthropic&logoColor=A7F3D0" alt="Claude Code" />
+
+**Tools & workflow**
+
+<img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=3DDC84" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=3DDC84" alt="GitHub" />
+<img src="https://img.shields.io/badge/Jira-161B22?style=for-the-badge&logo=jira&logoColor=3DDC84" alt="Jira" />
+<img src="https://img.shields.io/badge/IntelliJ IDEA-161B22?style=for-the-badge&logo=intellijidea&logoColor=3DDC84" alt="IntelliJ IDEA" />
+<img src="https://img.shields.io/badge/VS Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=3DDC84" alt="VS Code" />
+<img src="https://img.shields.io/badge/Claude Code-161B22?style=for-the-badge&logo=anthropic&logoColor=3DDC84" alt="Claude Code" />
 
 </div>
 
@@ -119,7 +128,7 @@
 <tr><td><b>JavaScript</b></td><td>GLPI, my CV website</td></tr>
 <tr><td><b>Go</b></td><td>Security-oriented tooling I'm studying</td></tr>
 <tr><td><b>PowerShell</b></td><td>Administration and automation on Windows</td></tr>
-<tr><td><b>HTML · CSS · SCSS · Less · Twig</b></td><td>Front-ends, themes and templates</td></tr>
+<tr><td><b>HTML · CSS · SCSS · Less · Twig · Thymeleaf</b></td><td>Front-ends, themes and templates</td></tr>
 <tr><td><b>Shell</b></td><td>Scripts and automation on Linux</td></tr>
 </table>
 
@@ -127,12 +136,12 @@
 
 <h2 align="center">🛡️ Security & AI focus</h2>
 
-<p align="center">I'm combining my systems and development background with my cybersecurity master's degree. Right now I'm interested in:</p>
+<p align="center">I'm combining my systems and development background with my cybersecurity specialization course. Right now I'm interested in:</p>
 
 <table align="center">
 <tr><td>🔐 <b>Secrets & key signing</b></td><td>Secrets management and hardware-backed signing, studying Go projects such as the Doppler CLI and Arc Remote Signer (AWS Nitro Enclaves)</td></tr>
 <tr><td>🤖 <b>AI in real workflows</b></td><td>AI-assisted development (certified by BigSchool), and automating and extending developer tools with LLMs</td></tr>
-<tr><td>📡 <b>Monitoring & response</b></td><td>Zabbix, logs and incident management as a base for detection and response</td></tr>
+<tr><td>📡 <b>Monitoring & response</b></td><td>Zabbix, Elastic Stack, logs and incident management as a base for detection and response</td></tr>
 </table>
 
 <h2 align="center">📊 GitHub stats</h2>
