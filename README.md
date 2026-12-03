@@ -6,7 +6,7 @@
 
 **Web Developer · Systems · Cybersecurity & AI enthusiast**
 
-📍 Málaga, Spain
+📍 Estepona, Spain
 
 <a href="https://joseantonioacebedoaragon.github.io/Curriculum/"><img src="https://img.shields.io/badge/CV-Live-3DDC84?style=for-the-badge&logo=googlechrome&logoColor=3DDC84&labelColor=0D1117" alt="CV" /></a>
 <a href="https://es.linkedin.com/in/jos%C3%A9-antonio-acebedo-arag%C3%B3n-5a164523a"><img src="https://img.shields.io/badge/LinkedIn-Connect-FFC933?style=for-the-badge&logo=linkedin&logoColor=FFC933&labelColor=0D1117" alt="LinkedIn" /></a>
@@ -46,7 +46,7 @@
 
 <table align="center">
 <tr><th></th><th>Studies</th><th>Institution</th><th>Period</th></tr>
-<tr><td>🛡️</td><td><b>Specialization Course in Cybersecurity in IT Environments</b></td><td>CIFP Nº1 de Ceuta (online)</td><td>2026 – Present</td></tr>
+<tr><td>🛡️</td><td><b>Specialization Course in Cybersecurity in IT Environments</b></td><td>CIFP Nº1 de Ceuta (online)</td><td>2026 – 2027 <sub>(expected)</sub></td></tr>
 <tr><td>💻</td><td><b>Web Application Development (DAW)</b></td><td>IES Mar de Alborán</td><td>2023 – 2025</td></tr>
 <tr><td>🖧</td><td><b>Microcomputer Systems and Networks (SMR)</b></td><td>IES Mar de Alborán</td><td>2021 – 2023</td></tr>
 </table>
@@ -87,6 +87,7 @@
 <img src="https://img.shields.io/badge/Twig-161B22?style=for-the-badge&logo=twig&logoColor=FFC933" alt="Twig" />
 <img src="https://img.shields.io/badge/Thymeleaf-161B22?style=for-the-badge&logo=thymeleaf&logoColor=FFC933" alt="Thymeleaf" />
 <img src="https://img.shields.io/badge/Bootstrap-161B22?style=for-the-badge&logo=bootstrap&logoColor=FFC933" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/Figma-161B22?style=for-the-badge&logo=figma&logoColor=FFC933" alt="Figma" />
 
 **Frameworks, data & messaging**
 
