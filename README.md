@@ -9,41 +9,42 @@
 📍 Málaga, Spain
 
 <a href="https://joseantonioacebedoaragon.github.io/Curriculum/"><img src="https://img.shields.io/badge/CV-Live-3DDC84?style=for-the-badge&logo=googlechrome&logoColor=3DDC84&labelColor=0D1117" alt="CV" /></a>
-<a href="https://es.linkedin.com/in/jos%C3%A9-antonio-acebedo-arag%C3%B3n-5a164523a"><img src="https://img.shields.io/badge/LinkedIn-Connect-3DDC84?style=for-the-badge&logo=linkedin&logoColor=3DDC84&labelColor=0D1117" alt="LinkedIn" /></a>
-<a href="mailto:j.acebedo05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-3DDC84?style=for-the-badge&logo=gmail&logoColor=3DDC84&labelColor=0D1117" alt="Email" /></a>
+<a href="https://es.linkedin.com/in/jos%C3%A9-antonio-acebedo-arag%C3%B3n-5a164523a"><img src="https://img.shields.io/badge/LinkedIn-Connect-FFC933?style=for-the-badge&logo=linkedin&logoColor=FFC933&labelColor=0D1117" alt="LinkedIn" /></a>
+<a href="mailto:j.acebedo05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-FF8A1F?style=for-the-badge&logo=gmail&logoColor=FF8A1F&labelColor=0D1117" alt="Email" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=JoseAntonioAcebedoAragon&style=flat-square&color=3DDC84&labelColor=0D1117&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=JoseAntonioAcebedoAragon&style=flat-square&color=FFC933&labelColor=0D1117&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## 👨‍💻 About me
+<h2 align="center">👨‍💻 About me</h2>
 
-I'm a web developer with a **systems and networks background**, currently going deeper into **cybersecurity** and **artificial intelligence**. I like understanding the whole path of an application: how it is written, how it is deployed, how it is monitored and how it can be attacked or defended.
+<p align="center">I'm a web developer with a <b>systems and networks background</b>, currently going deeper into <b>cybersecurity</b> and <b>artificial intelligence</b>.<br>I like understanding the whole path of an application: how it is written, deployed, monitored, and how it can be attacked or defended.</p>
 
-| | |
-|---|---|
-| 🔭 **Working on** | Back-end services with Spring Boot, PHP / Slim and RabbitMQ |
-| 🛠️ **Day to day** | Linux servers, Docker containers and monitoring with Zabbix |
-| 🛡️ **Studying** | Master's degree in Cybersecurity |
-| 🤖 **Exploring** | AI-assisted development and custom tooling (mods) for Claude Code |
-| 💬 **Ask me about** | Java, PHP, TypeScript, Linux, Docker, Zabbix, RabbitMQ, MySQL |
-| 🤝 **Open to** | Collaborating on innovative web applications |
+<table align="center">
+<tr><td>🔭 <b>Working on</b></td><td>Back-end services with Spring Boot, PHP / Slim and RabbitMQ</td></tr>
+<tr><td>🛠️ <b>Day to day</b></td><td>Linux servers, Docker containers and monitoring with Zabbix</td></tr>
+<tr><td>🛡️ <b>Studying</b></td><td>Master's degree in Cybersecurity</td></tr>
+<tr><td>🤖 <b>Exploring</b></td><td>AI-assisted development and custom tooling (mods) for Claude Code</td></tr>
+<tr><td>💬 <b>Ask me about</b></td><td>Java, PHP, TypeScript, Linux, Docker, Zabbix, RabbitMQ, MySQL</td></tr>
+<tr><td>🤝 <b>Open to</b></td><td>Collaborating on innovative web applications</td></tr>
+</table>
 
-## 🎓 Education
+<h2 align="center">🎓 Education</h2>
 
-| | Studies | |
-|---|---|---|
-| 🛡️ | **Master's degree in Cybersecurity** | In progress |
-| 💻 | **Higher Technician in Web Application Development (DAW)** | Completed |
-| 🖧 | **Intermediate Technician in Microcomputer Systems and Networks (SMR)** | Completed |
+<table align="center">
+<tr><th></th><th>Studies</th><th>Status</th></tr>
+<tr><td>🛡️</td><td><b>Master's degree in Cybersecurity</b></td><td>In progress</td></tr>
+<tr><td>💻</td><td><b>Higher Technician in Web Application Development (DAW)</b></td><td>Completed</td></tr>
+<tr><td>🖧</td><td><b>Intermediate Technician in Microcomputer Systems and Networks (SMR)</b></td><td>Completed</td></tr>
+</table>
 
-## 🧰 Tech stack
-
-Based on what is actually in my repositories.
+<h2 align="center">🧰 Tech stack</h2>
 
 <div align="center">
+
+<sub>Based on what is actually in my repositories</sub>
 
 **Languages**
 
@@ -56,29 +57,29 @@ Based on what is actually in my repositories.
 
 **Web & front-end**
 
-<img src="https://img.shields.io/badge/HTML-161B22?style=for-the-badge&logo=html5&logoColor=3DDC84" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css3&logoColor=3DDC84" alt="CSS" />
-<img src="https://img.shields.io/badge/SCSS-161B22?style=for-the-badge&logo=sass&logoColor=3DDC84" alt="SCSS" />
-<img src="https://img.shields.io/badge/Less-161B22?style=for-the-badge&logo=less&logoColor=3DDC84" alt="Less" />
-<img src="https://img.shields.io/badge/Twig-161B22?style=for-the-badge&logo=twig&logoColor=3DDC84" alt="Twig" />
+<img src="https://img.shields.io/badge/HTML-161B22?style=for-the-badge&logo=html5&logoColor=FFC933" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css3&logoColor=FFC933" alt="CSS" />
+<img src="https://img.shields.io/badge/SCSS-161B22?style=for-the-badge&logo=sass&logoColor=FFC933" alt="SCSS" />
+<img src="https://img.shields.io/badge/Less-161B22?style=for-the-badge&logo=less&logoColor=FFC933" alt="Less" />
+<img src="https://img.shields.io/badge/Twig-161B22?style=for-the-badge&logo=twig&logoColor=FFC933" alt="Twig" />
 
 **Frameworks & messaging**
 
-<img src="https://img.shields.io/badge/Spring Boot-161B22?style=for-the-badge&logo=spring&logoColor=3DDC84" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/Slim-161B22?style=for-the-badge&logo=slim&logoColor=3DDC84" alt="Slim" />
-<img src="https://img.shields.io/badge/RabbitMQ-161B22?style=for-the-badge&logo=rabbitmq&logoColor=3DDC84" alt="RabbitMQ" />
-<img src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=3DDC84" alt="MySQL" />
+<img src="https://img.shields.io/badge/Spring Boot-161B22?style=for-the-badge&logo=spring&logoColor=FF8A1F" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/Slim-161B22?style=for-the-badge&logo=slim&logoColor=FF8A1F" alt="Slim" />
+<img src="https://img.shields.io/badge/RabbitMQ-161B22?style=for-the-badge&logo=rabbitmq&logoColor=FF8A1F" alt="RabbitMQ" />
+<img src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=FF8A1F" alt="MySQL" />
 
 **Infrastructure, security & tools**
 
-<img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=3DDC84" alt="Linux" />
-<img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=3DDC84" alt="Docker" />
-<img src="https://img.shields.io/badge/Zabbix-161B22?style=for-the-badge&logo=zabbix&logoColor=3DDC84" alt="Zabbix" />
-<img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=3DDC84" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=3DDC84" alt="GitHub" />
-<img src="https://img.shields.io/badge/IntelliJ IDEA-161B22?style=for-the-badge&logo=intellijidea&logoColor=3DDC84" alt="IntelliJ IDEA" />
-<img src="https://img.shields.io/badge/VS Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=3DDC84" alt="VS Code" />
-<img src="https://img.shields.io/badge/Claude Code-161B22?style=for-the-badge&logo=anthropic&logoColor=3DDC84" alt="Claude Code" />
+<img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=A7F3D0" alt="Linux" />
+<img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=A7F3D0" alt="Docker" />
+<img src="https://img.shields.io/badge/Zabbix-161B22?style=for-the-badge&logo=zabbix&logoColor=A7F3D0" alt="Zabbix" />
+<img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=A7F3D0" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=A7F3D0" alt="GitHub" />
+<img src="https://img.shields.io/badge/IntelliJ IDEA-161B22?style=for-the-badge&logo=intellijidea&logoColor=A7F3D0" alt="IntelliJ IDEA" />
+<img src="https://img.shields.io/badge/VS Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=A7F3D0" alt="VS Code" />
+<img src="https://img.shields.io/badge/Claude Code-161B22?style=for-the-badge&logo=anthropic&logoColor=A7F3D0" alt="Claude Code" />
 
 </div>
 
@@ -86,52 +87,45 @@ Based on what is actually in my repositories.
 <summary><b>Where each language shows up</b></summary>
 <br>
 
-| Language | Where I use it |
-|---|---|
-| **Java** | Spring Boot projects, REST APIs, RabbitMQ messaging, DawFood, part of ims |
-| **PHP** | Slim and the IDB Mobile web projects, GLPI customization |
-| **TypeScript** | ims (Incident Management System) and my Claude Code mods |
-| **JavaScript** | GLPI, my CV website |
-| **Go** | Security-oriented tooling I'm studying (see below) |
-| **HTML · CSS · SCSS · Less · Twig** | Front-ends, themes and templates |
-| **Shell** | Scripts and automation on Linux |
+<table align="center">
+<tr><th>Language</th><th>Where I use it</th></tr>
+<tr><td><b>Java</b></td><td>Spring Boot projects, REST APIs, RabbitMQ messaging, DawFood, part of ims</td></tr>
+<tr><td><b>PHP</b></td><td>Slim and the IDB Mobile web projects, GLPI customization</td></tr>
+<tr><td><b>TypeScript</b></td><td>ims (Incident Management System) and my Claude Code mods</td></tr>
+<tr><td><b>JavaScript</b></td><td>GLPI, my CV website</td></tr>
+<tr><td><b>Go</b></td><td>Security-oriented tooling I'm studying</td></tr>
+<tr><td><b>HTML · CSS · SCSS · Less · Twig</b></td><td>Front-ends, themes and templates</td></tr>
+<tr><td><b>Shell</b></td><td>Scripts and automation on Linux</td></tr>
+</table>
 
 </details>
 
-## 🚀 Projects
+<h2 align="center">🛡️ Security & AI focus</h2>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**ims**](https://github.com/JoseAntonioAcebedoAragon/ims) | Incident Management System | TypeScript · Java |
-| [**DawFood**](https://github.com/JoseAntonioAcebedoAragon/DawFood) | Java application from my web development studies | Java |
-| [**Curriculum**](https://github.com/JoseAntonioAcebedoAragon/Curriculum) | My personal CV website ([live](https://joseantonioacebedoaragon.github.io/Curriculum/)) | HTML · CSS · JS |
+<p align="center">I'm combining my systems and development background with my cybersecurity master's degree. Right now I'm interested in:</p>
 
-**Private repositories**
+<table align="center">
+<tr><td>🔐 <b>Secrets & key signing</b></td><td>Secrets management and hardware-backed signing, studying Go projects such as the Doppler CLI and Arc Remote Signer (AWS Nitro Enclaves)</td></tr>
+<tr><td>🤖 <b>AI in real workflows</b></td><td>Automating and extending developer tools with LLMs</td></tr>
+<tr><td>📡 <b>Monitoring & response</b></td><td>Zabbix, logs and incident management as a base for detection and response</td></tr>
+</table>
 
-- 🤖 **Claude Code mods** (TypeScript): live usage limits, context and cost; model and effort suggestions; a prompt improver powered by Haiku.
-- 🎫 **GLPI AI** (PHP · JavaScript): AI-oriented work on top of the GLPI IT service-management platform.
-- 🌐 **IDB Mobile series** (Spring Boot, RabbitMQ, Slim, SCSS): my first full-stack projects with each of these technologies.
-
-## 🛡️ Security & AI focus
-
-I'm combining my systems and development background with my cybersecurity master's degree. Right now I'm interested in:
-
-- 🔐 **Secrets management and hardware-backed key signing**, studying Go projects such as the Doppler CLI and Arc Remote Signer (AWS Nitro Enclaves).
-- 🤖 **AI applied to real workflows**: automating and extending developer tools with LLMs.
-- 📡 **Monitoring and observability**: Zabbix, logs and incident management as a base for detection and response.
-
-## 📊 GitHub stats
+<h2 align="center">📊 GitHub stats</h2>
 
 <p align="center">
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=JoseAntonioAcebedoAragon&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=3DDC84&icon_color=3DDC84&text_color=C9D1D9&border_color=3DDC84" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=JoseAntonioAcebedoAragon&layout=compact&langs_count=8&hide_border=false&bg_color=0D1117&title_color=3DDC84&text_color=C9D1D9&border_color=3DDC84" alt="Top languages" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=JoseAntonioAcebedoAragon&show_icons=true&include_all_commits=true&bg_color=0D1117&border_color=3DDC84&title_color=3DDC84&icon_color=FFC933&text_color=C9D1D9&ring_color=FF8A1F" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=JoseAntonioAcebedoAragon&layout=compact&langs_count=8&bg_color=0D1117&border_color=3DDC84&title_color=3DDC84&text_color=C9D1D9" alt="Top languages" />
 </p>
 
-## 🎧 Now playing
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=JoseAntonioAcebedoAragon&background=0D1117&border=3DDC84&stroke=30363D&ring=FF8A1F&fire=FFC933&currStreakNum=3DDC84&sideNums=3DDC84&currStreakLabel=FFC933&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
+</p>
+
+<h2 align="center">🎧 Now playing</h2>
 
 <p align="center">
 <a href="https://open.spotify.com/user/joseesteponense-3">
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=joseesteponense-3&cover_image=true&theme=novatorem&show_offline=false&background_color=0D1117&interchange=false&bar_color=3DDC84&bar_color_cover=false" alt="Spotify now playing" />
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=joseesteponense-3&cover_image=true&theme=novatorem&show_offline=false&background_color=0D1117&interchange=false&bar_color=FF8A1F&bar_color_cover=false" alt="Spotify now playing" />
 </a>
 </p>
 
