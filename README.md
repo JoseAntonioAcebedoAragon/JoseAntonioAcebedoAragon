@@ -23,6 +23,7 @@
 <p align="center">I'm a web developer with a <b>systems and networks background</b>, currently going deeper into <b>cybersecurity</b> and <b>artificial intelligence</b>.<br>I like understanding the whole path of an application: how it is written, deployed, monitored, and how it can be attacked or defended.</p>
 
 <table align="center">
+<tr><td>🏨 <b>Currently</b></td><td>IT Helpdesk at Ikos Iberia Resorts</td></tr>
 <tr><td>🔭 <b>Working on</b></td><td>Back-end services with Spring Boot, PHP / Slim and RabbitMQ</td></tr>
 <tr><td>🛠️ <b>Day to day</b></td><td>Linux servers, Docker containers and monitoring with Zabbix</td></tr>
 <tr><td>🛡️ <b>Studying</b></td><td>Master's degree in Cybersecurity</td></tr>
@@ -31,20 +32,41 @@
 <tr><td>🤝 <b>Open to</b></td><td>Collaborating on innovative web applications</td></tr>
 </table>
 
+<h2 align="center">💼 Experience</h2>
+
+<table align="center">
+<tr><th>Role</th><th>Company</th><th>Period</th></tr>
+<tr><td><b>IT Helpdesk</b></td><td>Ikos Iberia Resorts</td><td>Aug 2024 – Present</td></tr>
+<tr><td><b>Software Developer</b></td><td>IDB Mobile Technology</td><td>Feb 2025 – Jun 2025</td></tr>
+<tr><td><b>Software Developer</b> <sub>(dual VET placement)</sub></td><td>IDB Mobile Technology</td><td>Apr 2024 – May 2024</td></tr>
+<tr><td><b>IT Helpdesk</b></td><td>Ikos Iberia Resorts</td><td>Mar 2023 – Nov 2023</td></tr>
+</table>
+
 <h2 align="center">🎓 Education</h2>
 
 <table align="center">
-<tr><th></th><th>Studies</th><th>Status</th></tr>
-<tr><td>🛡️</td><td><b>Master's degree in Cybersecurity</b></td><td>In progress</td></tr>
-<tr><td>💻</td><td><b>Higher Technician in Web Application Development (DAW)</b></td><td>Completed</td></tr>
-<tr><td>🖧</td><td><b>Intermediate Technician in Microcomputer Systems and Networks (SMR)</b></td><td>Completed</td></tr>
+<tr><th></th><th>Studies</th><th>Institution</th><th>Period</th></tr>
+<tr><td>🛡️</td><td><b>Master's degree in Cybersecurity</b></td><td>—</td><td>In progress</td></tr>
+<tr><td>💻</td><td><b>Web Application Development (DAW)</b></td><td>IES Mar de Alborán</td><td>2023 – 2025</td></tr>
+<tr><td>🖧</td><td><b>Microcomputer Systems and Networks (SMR)</b></td><td>IES Mar de Alborán</td><td>2021 – 2023</td></tr>
+</table>
+
+<h2 align="center">📜 Certifications</h2>
+
+<table align="center">
+<tr><th>Certificate</th><th>Issuer</th><th>Date</th></tr>
+<tr><td><b>Introduction to AI-assisted Development</b></td><td>BigSchool</td><td>Mar 2026</td></tr>
+<tr><td><b>University Specialization Course: Introduction to Java</b></td><td>Universidad Europea Miguel de Cervantes</td><td>2023</td></tr>
+<tr><td><b>Java course</b></td><td>OpenWebinars</td><td>Jul 2023</td></tr>
+<tr><td><b>PowerShell for administrators</b></td><td>OpenWebinars</td><td>Apr 2023</td></tr>
+<tr><td><b>HTML5 and CSS3</b></td><td>OpenWebinars</td><td>Apr 2023</td></tr>
 </table>
 
 <h2 align="center">🧰 Tech stack</h2>
 
 <div align="center">
 
-<sub>Based on what is actually in my repositories</sub>
+<sub>Based on my repositories and professional experience</sub>
 
 **Languages**
 
@@ -54,6 +76,7 @@
 <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=3DDC84" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Go-161B22?style=for-the-badge&logo=go&logoColor=3DDC84" alt="Go" />
 <img src="https://img.shields.io/badge/Shell-161B22?style=for-the-badge&logo=gnubash&logoColor=3DDC84" alt="Shell" />
+<img src="https://img.shields.io/badge/PowerShell-161B22?style=for-the-badge&logo=powershell&logoColor=3DDC84" alt="PowerShell" />
 
 **Web & front-end**
 
@@ -62,6 +85,7 @@
 <img src="https://img.shields.io/badge/SCSS-161B22?style=for-the-badge&logo=sass&logoColor=FFC933" alt="SCSS" />
 <img src="https://img.shields.io/badge/Less-161B22?style=for-the-badge&logo=less&logoColor=FFC933" alt="Less" />
 <img src="https://img.shields.io/badge/Twig-161B22?style=for-the-badge&logo=twig&logoColor=FFC933" alt="Twig" />
+<img src="https://img.shields.io/badge/Bootstrap-161B22?style=for-the-badge&logo=bootstrap&logoColor=FFC933" alt="Bootstrap" />
 
 **Frameworks & messaging**
 
@@ -94,6 +118,7 @@
 <tr><td><b>TypeScript</b></td><td>ims (Incident Management System) and my Claude Code mods</td></tr>
 <tr><td><b>JavaScript</b></td><td>GLPI, my CV website</td></tr>
 <tr><td><b>Go</b></td><td>Security-oriented tooling I'm studying</td></tr>
+<tr><td><b>PowerShell</b></td><td>Administration and automation on Windows</td></tr>
 <tr><td><b>HTML · CSS · SCSS · Less · Twig</b></td><td>Front-ends, themes and templates</td></tr>
 <tr><td><b>Shell</b></td><td>Scripts and automation on Linux</td></tr>
 </table>
@@ -106,7 +131,7 @@
 
 <table align="center">
 <tr><td>🔐 <b>Secrets & key signing</b></td><td>Secrets management and hardware-backed signing, studying Go projects such as the Doppler CLI and Arc Remote Signer (AWS Nitro Enclaves)</td></tr>
-<tr><td>🤖 <b>AI in real workflows</b></td><td>Automating and extending developer tools with LLMs</td></tr>
+<tr><td>🤖 <b>AI in real workflows</b></td><td>AI-assisted development (certified by BigSchool), and automating and extending developer tools with LLMs</td></tr>
 <tr><td>📡 <b>Monitoring & response</b></td><td>Zabbix, logs and incident management as a base for detection and response</td></tr>
 </table>
 
